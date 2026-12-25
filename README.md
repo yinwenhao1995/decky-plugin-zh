@@ -56,3 +56,11 @@ the top of each README.
 
 MIT for the translation scripts and documentation. The translated bundles
 follow the license of their respective upstream projects.
+
+## References & related repositories
+
+- Decky Loader — https://github.com/SteamDeckHomebrew/decky-loader
+- HelixSR Manager (upstream) — https://github.com/PeroTuncay/DeckyHelixSRManager
+- Game Glance (upstream) — https://github.com/michpalm/game-glance
+- Decky OptiScaler (upstream) — https://github.com/danielcamilo1/decky-optiscaler
+- Each translated plugin's own README (in its folder) lists its version and notes.

@@ -48,3 +48,11 @@ Decky OptiScaler → `Decky OptiScaler`。
 ## 许可证
 
 翻译脚本和文档采用 MIT；翻译后的 bundle 遵循各自上游项目的许可证。
+
+## 参考资料与相关仓库
+
+- Decky Loader —— https://github.com/SteamDeckHomebrew/decky-loader
+- HelixSR Manager（上游）—— https://github.com/PeroTuncay/DeckyHelixSRManager
+- Game Glance（上游）—— https://github.com/michpalm/game-glance
+- Decky OptiScaler（上游）—— https://github.com/danielcamilo1/decky-optiscaler
+- 各汉化语种的版本与说明见对应插件目录里的 README。
