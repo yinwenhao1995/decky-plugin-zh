@@ -2,12 +2,12 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · 🌐 Auto language detection: open [`docs/index.html`](docs/index.html) (redirects by browser language).
 
-Simplified Chinese (简体中文) translations for the **Decky Loader** plugins
-running on SteamOS handhelds, plus a few small mods.
+Simplified Chinese (简体中文) translations for a few **Decky Loader** plugins
+running on SteamOS handhelds.
 
 Each plugin here is a **prebuilt `dist/index.js`** with its UI strings translated
-into Simplified Chinese. Original files are kept next to them as
-`index.js.orig`; install instructions are below.
+into Simplified Chinese. Original files are kept next to them as `index.js.orig`;
+install instructions are below.
 
 ## Description / 说明
 
@@ -22,12 +22,9 @@ into Simplified Chinese. Original files are kept next to them as
 
 | Folder | Plugin | Version | Notes |
 |---|---|---|---|
-| [css-loader](css-loader/) | CSS Loader (SDH-CssLoader) | 2.1.3 | UI + settings translated. Plus [themes](themes/) theme-name translation script |
 | [helixsr-manager](helixsr-manager/) | HelixSR Manager | 0.13.2 | UI, status, dialogs, option labels translated |
 | [game-glance](game-glance/) | Game Glance | 3.6.2 | Panel/settings strings translated |
 | [decky-optiscaler](decky-optiscaler/) | Decky OptiScaler | 0.0.7 | Main flow/status/error messages translated; advanced config labels stay English |
-| [decky-dsh](decky-dsh/) | DeckyDSH | 1.0.3 | Not a translation: patch switching the provider to OpenCode Go |
-| [themes](themes/) | CSS Loader themes | — | Theme name translation mapping + script (theme.json `name` and dependency names) |
 
 ## Usage
 
@@ -43,23 +40,16 @@ For each plugin folder:
    ```
 
 Plugin folder names on the device:
-CSS Loader → `SDH-CssLoader`, HelixSR Manager → `HelixSR-Manager`,
-Game Glance → `game-glance`, Decky OptiScaler → `Decky OptiScaler`.
+HelixSR Manager → `HelixSR-Manager`, Game Glance → `game-glance`,
+Decky OptiScaler → `Decky OptiScaler`.
 
 To restore the English version, copy `index.js.orig` back to `index.js`
 (or replace it with the upstream release).
 
-## Theme names (themes/)
-
-The `themes/` folder contains `theme-names.json` (English → Chinese mapping) and
-`apply_theme_names.py`, which updates `name` and dependency references in every
-`theme.json` under the CSS Loader themes directory (default
-`/home/deck/homebrew/themes`). See [themes/README.md](themes/README.md).
-
 ## Language support
 
 Every document is in English and Simplified Chinese. Open
-[`docs/index.html`](docs/index.html) for automatic detection, or use the links at
+[`docs/index.html`](docs/index.html) for automatic language detection, or use the links at
 the top of each README.
 
 ## License
